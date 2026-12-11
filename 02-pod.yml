@@ -7,3 +7,7 @@ spec:
   containers:
     - name: nginx-container1
       image: nginx:1.26
+     
+    - image: almalinux:9
+      name: almalinux
+      command: ["sleep", "300"]
