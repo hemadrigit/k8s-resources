@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Pod
+metadata:
+   name: annotations-demo
+   labels:
+      project: roboshop
+      environment: dev
+      product: kubernetes
+   annotations:
+     git-commit: "75u7tu7rjjj"
+     owner-team: "engineering_team@xyz"      
+spec:
+  containers:
+    - name: nginx
+      image: nginx:1.26
