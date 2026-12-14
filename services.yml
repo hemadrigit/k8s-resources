@@ -1,0 +1,27 @@
+apiVersion: v1
+kind: Service
+metadata:
+   name: frontend
+spec:
+  selectors:
+    component: frontend
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 80
+
+---    
+apiVersion: v1
+kind: Pod
+metadata:
+   name: frontend
+   labels:
+     project: roboshop
+     component: frontend
+spec:
+  containers:
+    - name: nginx
+      image: nginx:1.26
+      ports:
+        - containerPort: 80
+
