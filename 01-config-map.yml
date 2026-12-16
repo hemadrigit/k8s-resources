@@ -2,9 +2,8 @@ apiVersion: v1
 kind: ConfigMap
 metadata:
   name: nginx-configmap
-  data: |
-     project: icon
-     location: chennai
-     environment: development
-     tool: kubernetes
-     
+data: |
+  project: icon
+  location: chennai
+  environment: development
+  tool: kubernetes
