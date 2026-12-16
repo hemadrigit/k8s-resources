@@ -8,4 +8,4 @@ spec:
       image: nginx:1.26
       envFrom:
         - configMapRef:
-          name: nginx-config1
+            name: nginx-config1
