@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: nginx-configuration
+data:
+  welcome.txt |
+     This is for config map testing
+     This is for config map mount testing 
+     This is learning kubernetes topics 
