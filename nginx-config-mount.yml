@@ -9,10 +9,9 @@ spec:
       volumeMounts:
         - name: config-volume
           mountPath: /app/config
-
   volumes:
     - name: config-volume
       configMap:
-        - name: nginx-configuration
+        name: nginx-configuration
   
         
